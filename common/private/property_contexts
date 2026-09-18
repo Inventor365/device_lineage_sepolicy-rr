@@ -61,3 +61,6 @@ persist.sys.pif.                       u:object_r:pif_prop:s0
 
 # SurfaceFlinger refresh rate overlay: sysfs node with the panel's measured refresh rate
 ro.surface_flinger.panel_refresh_rate_node u:object_r:surfaceflinger_prop:s0 exact string
+
+# Legacy public build fingerprint queried by qtidataservices and device apps.
+ro.product.fingerprint u:object_r:build_prop:s0 exact string
